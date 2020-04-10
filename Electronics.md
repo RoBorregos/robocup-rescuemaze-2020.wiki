@@ -61,9 +61,17 @@ If you want to rout faster, download local router. We tried to let every compone
 
 ![PCB](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/PCB.PNG)
 ## Finished PCB
-Image of PCB
+![PCB](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/PCBFinished.PNG)
 
 ## Additional modifications and improvements
-Additional modifications when assembling or that were not planned in the PCB design/improvements.
+We change the OpenMV ports, beocuse the were connected to a PWM and had to be in Analogic, so we connect whit one cable direct to the micro pin.
+
+Use better your space, i didn't accomodate really well.
+You may made a smaller PCB.
+
+Let the MOSI,MISO and SCK pins whit one header, it makes easier to burn the bootloader if you have problems whit it.
+
 ## References/Support links
-Tutorials you followed, links to git
+I follow this tutorial to made the Arduino Mega DIY (It's in spanish)
+
+[DIY Arduino](https://www.prometec.net/arduino-en-protoboard/)
