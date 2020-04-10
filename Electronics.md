@@ -1,4 +1,4 @@
-# Electronics
+# Electronics Wiki
 ## Overview
 This area is made to describe everything  related to robot electronics, used materials, schematics, etc.
 
