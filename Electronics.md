@@ -61,7 +61,7 @@ If you want to rout faster, download local router. We tried to let every compone
 
 ![PCB](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/PCB.PNG)
 ## Finished PCB
-![PCB](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/PCBFinished.PNG)
+![PCB](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/PCBFinished.jpeg)
 
 ## Additional modifications and improvements
 We change the OpenMV ports, beocuse the were connected to a PWM and had to be in Analogic, so we connect whit one cable direct to the micro pin.
