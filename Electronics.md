@@ -14,23 +14,26 @@ On the other hand, we use only one to the logic voltage.
 We use a Step Down whit display to decrease the voltage battery, becosue the voltage logic is 5V, and the motors need 6V. After accommodating the batteries, we proceed to connect the voltage to the step down and the voltage regulator of the motors
 
 ### Schematic diagram
-Image of schematic module
+We put all the Block T motors, separated becouse they have to have 2.0 mm width. We connected in parallel whit some cable in the finished PCB.
 
-![image](files/Users/diego/Downloads/lmao.jpeg)
+![image](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/Power.PNG)
 
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
 
-## [Logic/programming module] module
-Small description of what the module does, power specifications, etc.
+## Logic/programming module
+
+For the logic, we use one battery of 7.4V and 1300 mhA.
+We connected the battery to a Step Down to regulate the Voltage, becouse our logis it's 5V. 
+
+We decided to create our own Arduino Mega, becouse if we use the normal one it usses a lot of space in the robot. And we can only use the necesary pins in the ATMega, also you can put your programmer wherever you want.
 ### Schematic diagram
-Image of schematic module
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+We connect all the 5V after StepDown together. Only use 1 diodo Schottky to the Micro.
+
+![image](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/Logic.PNG)
 ## Electronic components
  Material |Type
 --------|------
 Resistor|10k &#8486;, 220&#8486;, 100k &#8486;
 ATMega|2560
-Arduino| Mega 2560
 Block T|
 JST-XH|Male and Female
 Lipo battery| 7.4V 1300mhA
@@ -45,13 +48,21 @@ Module I2C| 16x2
 Buttons| 
 Limit Switches|
 Step Down| LM2596
+Motor controlator| L293D
+Capacitors| 100nF
+Crystal| 16 MHz
+Diode| Schottky
 
 ## PCB Layout
-Image of PCB layout
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+
+PCB routed in EasyEDA
+
+If you want to rout faster, download local router. We tried to let every component int he PCB near the real position of the sensor in the robot. Ont he other hand, we use 2 layer PCB, 1.6mm width.
+
+![PCB](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Files/PCB.PNG)
 ## Finished PCB
 Image of PCB
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+
 ## Additional modifications and improvements
 Additional modifications when assembling or that were not planned in the PCB design/improvements.
 ## References/Support links
