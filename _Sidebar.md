@@ -3,4 +3,5 @@
 * [Algorithm](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Algorithm)
 * [Vision](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Vision)
 * [Electronics](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Electronics)
+  * [Block Diagram](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Block-Diagram)
 * [Mechanic](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Mechanic)
