@@ -1,4 +1,4 @@
-# RoBorregos Rescue Maze 2020
+# RoBorregos Rescue Maze 2020 Wiki
 Welcome to this project's wiki! This is the repository of the RoBorregos Robotics Team for the competition [Rescue Maze](http://junior.robocup.org/rcj-rescue-maze/) of the [RoboCup](https://www.robocup.org/).
 ## Requirements
 ### Hardware
