@@ -4,7 +4,7 @@ This area is made to describe everything  related to robot electronics, used mat
 
 We rely on EasyEDA software for both schematic and PCB development. 
 ## Block Diagram
-To see the block diagram press [Here]()
+To see the block diagram press **_[Here](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Block-Diagram)_**
 ## Power supply module
 We used 3 lipo battery in the robot. The three of it had 7.4V and 1300 mhA.
 
