@@ -14,3 +14,4 @@ C++, Python, Arduino IDE, OpenMv IDE, Visual Studio Code, Solid Works, EasyEDA.
 * [Mechanic](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Mechanic)
 ## Contact
 [Facebook](https://www.facebook.com/RoBorregos)
+#### Note: There may be some parts of the programming, mechanics or electronics that still need improvements and corrections because we were not able to compete at the national tournament by the influence of the COVID-19 pandemic.
