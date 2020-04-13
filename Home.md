@@ -8,7 +8,7 @@ C++, Python, Arduino IDE, OpenMv IDE, Visual Studio Code, Solid Works, EasyEDA.
 ## Wiki Pages 
 
 * [Control](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Control)
-* [Algorithm](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Algorithm)
+* [Logic](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Logic)
 * [Vision](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Vision)
 * [Electronics](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Electronics)
 * [Mechanic](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Mechanic)
