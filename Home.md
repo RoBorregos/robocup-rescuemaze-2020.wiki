@@ -1,5 +1,5 @@
 # RoBorregos Rescue Maze 2020 Wiki
-Welcome to this project's wiki! This is the repository of the RoBorregos Robotics Team for the competition [RoboCupJunior'-RescueMaze](http://junior.robocup.org/rcj-rescue-maze/) of the [RoboCup](https://www.robocup.org/).
+Welcome to this project's wiki! This is the repository of the RoBorregos Robotics Team for the competition [RoboCupJunior-RescueMaze](http://junior.robocup.org/rcj-rescue-maze/) of the [RoboCup](https://www.robocup.org/).
 ## Requirements
 ### Hardware
 Arudino MEGA microcontroler, OpenMV Cam.
