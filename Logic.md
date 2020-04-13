@@ -1,5 +1,5 @@
 ## Overview
-This area of the wiki was made to introduce the reader to the robot's main algorithm code.
+This area of the wiki was made to introduce the reader to the robot's main algorithm.
 
 ## Software
 * Visual Studio code.
