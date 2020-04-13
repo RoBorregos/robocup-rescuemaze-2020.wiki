@@ -10,7 +10,9 @@ This area of the wiki was made to introduce the reader to the robot's main algor
 
 ## Explanation
 The main purpose of this logic part of the code is the correct and efficient decision making of the robot. It is possible thanks to multiple classes that work together to achieve the prime movement pattern and most of the calculations that the robot makes related to positioning. 
- The algorithm is divided in classes, which are nested as in the following image (some of them are used by the control part):
+ The algorithm is divided in classes, which are nested as in the following image (PhysicalFunctions is used also by the control part):
+
+![alt text](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/Robot_Implementation/src/Images/Esquema_Clases.png "Classes diagram")
 
 ## Classes
 This is a list that includes the name a short description of each class:
