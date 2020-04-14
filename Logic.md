@@ -38,6 +38,5 @@ To implement a strategy to freely move on the different zones of the maze travel
 
 ## References/Support links
 [Dijkstra's Algorithm](https://www.youtube.com/watch?v=GazC3A4OQTE&t=257s)
-
 [RoBorrego's RoBorregos-Japon repository](https://github.com/tomvik/RoBorregos-Japon) (To complete the VirtualFunctions class)
 [RoBorrego's Robocup2018 repository](https://github.com/AJahueyM/Robocup2018) (To create the TVector class)
