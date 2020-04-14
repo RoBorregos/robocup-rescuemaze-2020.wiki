@@ -1,5 +1,5 @@
 ## Overview
-Control System programmer was to ensure the precise movement and correct performance of the sensors behind the robot. PID algorithms and their applications.
+Control System programmer was to ensure the precise movement and correct performance of the sensors behind the robot. It is use PID algorithms and their applications. The main objective is has a perfect robot movement to get a a great performance in the competition.
 
 ## Software
 * Arduino Software(IDE).
@@ -18,7 +18,7 @@ Control System programmer was to ensure the precise movement and correct perform
 [Control](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/Control) class has all the functions to get all the correct values of the sensors to move the robot in the desired direction. This class is so necessary to move the robot in the desired position.
 
 ## DropKit
-[DropKit](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/DropKit) class was implemented to drop kit if the robot detect a victim on whole map.
+[DropKit](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/DropKit) class was implemented to drop kit whit a servo if the robot detect a victim on whole map.
 
 ## Motors
 [Motors](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/Motors) class was implemented to move the robot in any direction.
@@ -34,4 +34,5 @@ To know how to use multiplexor in code, go to visit this web page [Multiplexor t
 [Screen](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/Screen) class was implemented to use the Liquid Crystal Display, has all the functions to print on the screen in any way.
 
 ## SensorMap
-[SensorMap](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/SensorMap) class has all the functions to detect targets on the map, there are functions to detect the tile color, detect heat victims, and detect if there are walls around the robot with the ultrasonic sensors. 
+[SensorMap](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/SensorMap) class has all the functions to detect targets on the map, there are functions to detect the tile color, detect heat victims, and detect if there are walls around the robot with the ultrasonic sensors.
+To know how to give each direction to MLX90614 sensor and detect heat victims, go to this web page [MLX90614](https://ofimatica-programacion.blogspot.com/2017/05/arduino-mega-leer-dos-sensores-mlx90614.html)
