@@ -34,7 +34,7 @@ This is a list that includes the name a short description of each class:
 Just to have the Arduino IDE and preferably an Arduino MEGA to run the code.
 
 ## Aditional modifications and improvements
-To implement a strategy to freely move on the different zones of the maze traveling through the shortest and most efficient path, using the calss Dijkstra to make those calculations. It would be good if the logic segment and the control  segment used the same function to move, detect walls, colors, orientation, etc. and update the map according to those measurements.
+To implement a strategy to freely move on the different zones of the maze traveling through the shortest and most efficient path, using the class Dijkstra to make those calculations. It would be good if the logic segment and the control  segment used the same function to move, detect walls, colors, orientation, etc. and update the map according to those measurements.
 
 ## References/Support links
 [Dijkstra's Algorithm YouTube video](https://www.youtube.com/watch?v=GazC3A4OQTE&t=257s), by Computerphile
