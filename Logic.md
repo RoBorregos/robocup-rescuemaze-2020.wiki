@@ -37,7 +37,7 @@ Just to have the Arduino IDE and preferably an Arduino MEGA to run the code.
 To implement a strategy to freely move on the different zones of the maze traveling through the shortest and most efficient path, using the calss Dijkstra to make those calculations. It would be good if the logic segment and the control  segment used the same function to move, detect walls, colors, orientation, etc. and update the map according to those measurements.
 
 ## References/Support links
-[Dijkstra's Algorithm](https://www.youtube.com/watch?v=GazC3A4OQTE&t=257s)
+[Dijkstra's Algorithm YouTube video](https://www.youtube.com/watch?v=GazC3A4OQTE&t=257s), by Computerphile
 
 [RoBorrego's RoBorregos-Japon repository](https://github.com/tomvik/RoBorregos-Japon) (To complete the VirtualFunctions class)
 
