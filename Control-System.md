@@ -28,6 +28,7 @@ Control System programmer was to ensure the precise movement and correct perform
 
 ## Multiplexor
 [Multiplexor](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/Multiplexor) class was implemented to use some sensors with I2C, this sensor ignores I2C errors and allows better functionality.
+To know how to use multiplexor in code, go to visit this web page [Multiplexor tcaselect](https://learn.adafruit.com/adafruit-tca9548a-1-to-8-i2c-multiplexer-breakout/wiring-and-test)
 
 ## Screen
 [Screen](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/Screen) class was implemented to use the Liquid Crystal Display, has all the functions to print on the screen in any way.
