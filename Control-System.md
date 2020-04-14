@@ -1,5 +1,5 @@
 ## Overview
-Control System programmer was to ensure the precise movement and correct performance of the sensors behind the robot. It is use PID algorithms and their applications. The main objective is has a perfect robot movement to get a a great performance in the competition.
+Control System programmer was to ensure the precise movement and correct performance of the sensors behind the robot. The main objective is has a perfect robot movement to get a a great performance in the competition.
 
 ## Software
 * Arduino Software(IDE).
