@@ -1,5 +1,8 @@
 ## Overview
-This area of the wiki was made to introduce the reader to the robot's main algorithm.
+This area of the wiki was made to introduce the reader to the robot's main algorithm. The main purpose of this logic part of the code is the correct and efficient decision making of the robot. It is possible thanks to multiple classes that work together to achieve the prime movement pattern and most of the calculations that the robot makes related to positioning. 
+ The algorithm is divided in classes, which are nested as in the following image (PhysicalFunctions is used also by the control part):
+
+![alt text](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/Robot_Implementation/src/Images/Esquema_Clases.png "Classes diagram")
 
 ## Software
 * Visual Studio code.
@@ -7,12 +10,6 @@ This area of the wiki was made to introduce the reader to the robot's main algor
 
 ## Language
 * C++.
-
-## Explanation
-The main purpose of this logic part of the code is the correct and efficient decision making of the robot. It is possible thanks to multiple classes that work together to achieve the prime movement pattern and most of the calculations that the robot makes related to positioning. 
- The algorithm is divided in classes, which are nested as in the following image (PhysicalFunctions is used also by the control part):
-
-![alt text](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/Robot_Implementation/src/Images/Esquema_Clases.png "Classes diagram")
 
 ## Classes
 This is a list that includes the name a short description of each class:
@@ -32,3 +29,14 @@ This is a list that includes the name a short description of each class:
 * [PhyisicalFunctions](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Robot_Implementation/Libraries/PhysicalFunctions): Works in conjunction with the control section of the code. Uses the class map to move the robot according to the desired path to follow. It also receives a map and update it according to what the robot detects.
 
 * [VirtualFunctions](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Robot_Implementation/Libraries/VirtualFunctions): Class used to test the logic of the algorithm and the decisions that the robot should make using a char map simulating a physical map without having to use the robot.
+
+## Instalation Requirements
+Just to have the Arduino IDE and preferably an Arduino MEGA to run the code.
+
+## Aditional modifications and improvements
+To implement a strategy to freely move on the different zones of the maze traveling through the shortest and most efficient path, using the calss Dijkstra to make those calculations. It would be good if the logic segment and the control  segment used the same function to move, detect walls, colors, orientation, etc. and update the map according to those measurements.
+
+## References/Support links
+[Dijkstra's Algorithm](https://www.youtube.com/watch?v=GazC3A4OQTE&t=257s)
+[RoBorrego's RoBorregos-Japon repository](https://github.com/tomvik/RoBorregos-Japon) (To complete the VirtualFunctions class)
+[RoBorrego's Robocup2018 repository](https://github.com/AJahueyM/Robocup2018) (To create the TVector class)
