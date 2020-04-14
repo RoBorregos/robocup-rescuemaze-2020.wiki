@@ -9,7 +9,7 @@ Control System programmer was to ensure the precise movement and correct perform
 * C++.
 
 ## BNO
-[BNO](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/BNO) class has all the functions to get the robot angle. 
+[BNO](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/BNO) class has all the functions to get the robot angle and his calibration. To have a good use of the BNO, you need to calibrate it before you use it. 
 
 ## Common
 [Common](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/tree/Control/Libraries/Common) file was implemented to use all the variables that you can use in all the files.
