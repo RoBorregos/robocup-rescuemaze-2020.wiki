@@ -1,5 +1,5 @@
 * [Home](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki)
-* [Control](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Control)
+* [Control](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Control-System)
 * [Logic](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Logic)
 * [Vision](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Vision)
 * [Electronics](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/wiki/Electronics)
