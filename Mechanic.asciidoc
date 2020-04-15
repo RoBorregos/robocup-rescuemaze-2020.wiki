@@ -12,4 +12,4 @@ Description of the part and its independent and dependent function to the rest o
 ### Pieces
 Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
 
-###Electronic components & software
+### Electronic components & software
