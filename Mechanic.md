@@ -1,6 +1,6 @@
 
 ## Overview
-This part of thw wiki is made to explain the physical design of the robot, the process of construction and the materials required to build the robot
+This part of the wiki is made to explain the physical design of the robot, the process of construction and the materials required to build the robot
 
 What does the area do? Purpose?
 
