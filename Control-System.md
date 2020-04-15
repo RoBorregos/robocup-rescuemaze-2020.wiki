@@ -8,7 +8,7 @@ Control System programmer was to ensure the precise movement and correct perform
 ## Language
 * C++.
 
-## Code Graphic
+## Code Scheme
 ![alt text](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/Robot_Implementation/src/Images/code_graphic.png "Classes diagram")
 
 ## BNO
