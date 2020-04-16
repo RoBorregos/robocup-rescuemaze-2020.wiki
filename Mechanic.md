@@ -6,7 +6,7 @@ This part of the wiki is made to explain the physical design of the robot, the p
 
 ## Tech and materials used
 
-SolidWorks, 3D printing software, acrylic, PLA, screws
+SolidWorks, 3D printing software, acrylic, PLA, screws, 3D printer
 
 ## Chasis
 
