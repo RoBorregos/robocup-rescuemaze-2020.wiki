@@ -10,6 +10,8 @@ SolidWorks, 3D printing software, acrylic, PLA, screws, 3D printer, laser cut ma
 
 ## Chasis
 
+
+
 ### Overview
 
 Description of the part and its independent and dependent function to the rest of the robot
