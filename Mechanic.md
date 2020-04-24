@@ -18,6 +18,8 @@ Description of the part and its independent and dependent function to the rest o
 
 ### Pieces
 
+![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/dispensador%20final%20atras.JPG)
+
 Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
 
 ### Electronic components & software
