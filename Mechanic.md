@@ -10,7 +10,7 @@ SolidWorks, 3D printing software, acrylic, PLA, screws, 3D printer, laser cut ma
 
 ## Chasis
 
-![labeling](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/labeling.png)
+![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/maze%20nacional.JPG)
 
 ### Overview
 
