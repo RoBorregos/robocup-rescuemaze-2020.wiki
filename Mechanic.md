@@ -41,6 +41,9 @@ The body of the robot is split in two and joined by a rotating part. This gives 
 
 The robot uses four wheels with individual motors to aid in control. These motors are attached to the robot floor by 3d printed pieces. The wheels are inside of the body, reducing the dimensions of it.
 
+## Organization of the robot
 
+The electronic board is located in the front of the robot. The dispenser is located in the back, along with the batteries. 
 
+![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/disposition.JPG)
 
