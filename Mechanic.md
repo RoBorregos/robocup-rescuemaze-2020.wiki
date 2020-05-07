@@ -10,56 +10,37 @@ SolidWorks, 3D printing software, acrylic, PLA, screws, 3D printer, laser cut ma
 
 ## Chasis
 
+The main structure of the robot was made of four sheets of acrylic like floor and ceiling, and 3D printed pieces as the walls of the robot. This is a closed structure with de electronic components and batteries on the inside and diferent sensors on the outside.
+
+The structure ir suported with screws mainly, avoiding the use of glue and helping in the process of assembly and disarm.
+
 ![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/maze%20nacional.JPG)
 
-### Overview
 
-Description of the part and its independent and dependent function to the rest of the robot
+## Pieces
 
-### Pieces
+### Dispenser
+
+The dispenser is the part in charge of depositing the kits when required, transforming the code into mechanical movement. This action is very important, because the main function of the robot is to dispense rescue kits.
+This part works with a Servomotor sg90. This motor moves a rack pinion system, and this movement throws the kits individually. 
 
 ![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/dispensador%20final%20atras.JPG)
+Every piece of this model is shown in a diferent color for better visualization
 
-Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
 
-### Electronic components & software
+### Suspension
 
-A description of the components found, how they are coupled and details about the wiring, as well as how it gets controlled
+The body of the robot is split in two and joined by a rotating part. This gives the robot the ability to move its two parts individually, making it easier to pass through difficult obstacles. This piece is suported with 5mm screws.
 
-Images of the assembled part in the CAD Software
+![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/suspension%20nacional.JPG)
 
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
 
-Images of the finished part
+### Wheels
 
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+![labeling](https://github.com/RoBorregos/RoboCup_RescueMaze_2020/blob/master/Mechanic/maze%20nacional%20perfil.JPG)
 
-## Dispenser
+The robot uses four wheels with individual motors to aid in control. These motors are attached to the robot floor by 3d printed pieces. The wheels are inside of the body, reducing the dimensions of it.
 
-### Overview
 
-Description of the part and its independent and dependent function to the rest of the robot
 
-### Pieces
 
-Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
-
-### Electronic components & software
-
-A description of the components found, how they are coupled and details about the wiring)
-
-##### (Images of the assembled part in the CAD Software)
-
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
-
-##### (Images of the finished part)
-
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
-
-## Additional modifications and improvements
-
-Additional modifications when assembling or that were not planned in the CAD design. Things to improve.
-
-## References/Support links
-
-Tutorials you followed, links to git or materials
